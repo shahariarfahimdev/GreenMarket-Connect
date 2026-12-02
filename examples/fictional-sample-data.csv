@@ -1,0 +1,6 @@
+vendor_id,business_name,contact_name,product_type,market_name,market_date,booth,participation_status
+V-001,Maple Ridge Produce,Jordan Lee,Vegetables,Harbor Community Market,2027-04-09,B01,Confirmed
+V-002,Sunrise Orchard,Alex Morgan,Fruit,Harbor Community Market,2027-04-09,B02,Confirmed
+V-003,Meadow Bread Co.,Taylor Kim,Baked Goods,Harbor Community Market,2027-04-09,B03,Invited
+V-001,Maple Ridge Produce,Jordan Lee,Vegetables,Eastwood Market,2027-04-10,C01,Confirmed
+V-004,Riverbend Flowers,Casey Rivera,Flowers,Eastwood Market,2027-04-10,C02,Cancelled
