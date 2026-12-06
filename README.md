@@ -83,3 +83,9 @@ Features in the design documents are **proposed** unless specifically verified i
 
 ---
 **Built independently as a nonprofit technology portfolio case study.**
+
+## Portfolio navigation
+
+**Applied prototype · Project 9 of 27.** Independent nonprofit operations and relational data-model case study.
+
+[Browse projects in recommended order](https://github.com/shahariarfahimdev/ShahariarFahimDev-Studio#project-index--recommended-viewing-order).
